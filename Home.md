@@ -12,5 +12,5 @@ Proyect Description and Foto mela (missing)
         * Git Repository: https://github.com/BVLC/caffe
         * bible, you'll need this
         * Instalation tutorial for ubuntu 16.04: https://www.youtube.com/watch?v=DnIs4DRjNL4
-        * othe user guides: https://github.com/BVLC/caffe/wiki/Ubuntu-16.04-or-15.10-Installation-Guide and https://gist.github.com/titipata/f0ef48ad2f0ebc07bcb9 
+        * othe users guides: https://github.com/BVLC/caffe/wiki/Ubuntu-16.04-or-15.10-Installation-Guide and https://gist.github.com/titipata/f0ef48ad2f0ebc07bcb9 
         * issue page: https://github.com/BVLC/caffe/issues you'll get used to visit this site. ): 
